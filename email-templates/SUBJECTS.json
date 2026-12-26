@@ -1,0 +1,10 @@
+{
+  "registration": "Welcome to FXGOLDLOGIC — Verify your email",
+  "password_reset": "FXGOLDLOGIC — Reset your password",
+  "approved": "FXGOLDLOGIC — Membership approved",
+  "rejected": "FXGOLDLOGIC — Membership application update",
+  "renewed": "FXGOLDLOGIC — Membership renewed",
+  "expiring": "FXGOLDLOGIC — Membership expires soon",
+  "expired": "FXGOLDLOGIC — Membership expired",
+  "maintenance": "FXGOLDLOGIC — System maintenance"
+}

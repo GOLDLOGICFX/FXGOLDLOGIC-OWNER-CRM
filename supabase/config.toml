@@ -1,0 +1,6 @@
+# Only used for the two included functions. Never push this config to production.
+project_id = "fxgoldlogic-owner-crm"
+[functions.fx-email-worker]
+verify_jwt = false
+[functions.fx-email-webhook]
+verify_jwt = false
